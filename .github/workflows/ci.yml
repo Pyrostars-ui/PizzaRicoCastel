@@ -47,7 +47,7 @@ jobs:
 
     steps:
       - name: Récupération du code source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # ------------------------------------------------------------------------
       # EXTRACTION ET CONFIGURATION DU RUNTIME PHP (Format MAJOR.MINOR strict)
