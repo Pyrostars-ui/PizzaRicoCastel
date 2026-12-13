@@ -61,3 +61,8 @@ upgrade-stack:
 	$(DOCKER_APP) composer update "symfony/*" --with-all-dependencies
 	$(DOCKER_APP) vendor/bin/rector process
 	$(DOCKER_APP) composer check
+.PHONY: setup-hooks
+
+setup-hooks:
+	git config --local core.hooksPath .githooks
+	chmod +x .githooks/pre-commit
