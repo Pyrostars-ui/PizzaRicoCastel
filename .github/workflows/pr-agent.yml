@@ -22,7 +22,7 @@ jobs:
         id: pragent
         # Revue IA consultative : une indisponibilité du service LLM tiers ne doit pas bloquer le pipeline.
         continue-on-error: true
-        uses: the-pr-agent/pr-agent@dec3e88c029c0a32957bd95aa694cb34d2b256e0 # main
+        uses: the-pr-agent/pr-agent@4cde855327df6ae430543c3a4f69e126844d9325 # main
         env:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
